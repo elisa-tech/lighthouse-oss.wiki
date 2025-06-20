@@ -9,12 +9,7 @@
 - 
 
 ## Introduction slides and lighthouse-oss repo
-<object data="https://github.com/elisa-tech/lighthouse-oss/wiki/files/2025-06-20_lighthouse-oss-kickoff.pdf" type="application/pdf" width="700px" height="700px">
-    <embed src="https://github.com/elisa-tech/lighthouse-oss/wiki/files/2025-06-20_lighthouse-oss-kickoff.pdf">
-        <p>Find the slides for download here: <a href="https://github.com/elisa-tech/lighthouse-oss/wiki/files/2025-06-20_lighthouse-oss-kickoff.pdff">Kickoff slides</a>.</p>
-    </embed>
-</object>
-
+- Find the slides for download here: [Kickoff slides](https://github.com/elisa-tech/lighthouse-oss/wiki/files/2025-06-20_lighthouse-oss-kickoff.pdf)
 -
 
 ## Work towards something presentable for OSS EU 
