@@ -22,3 +22,4 @@
 -
 
 Collaborative editing:
+- https://mensuel.framapad.org/p/lighthouse-oss-af5r?lang=en
