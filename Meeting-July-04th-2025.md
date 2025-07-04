@@ -48,14 +48,15 @@
 - Anyone taking first work packages?
 - What limits you from contributions?
 
+***
+
+**Helpful links**
+* Location of meeting minutes: https://github.com/elisa-tech/lighthouse-oss/wiki
+* Mailing list: https://lists.elisa.tech/g/lighthouse
+* Repository: https://github.com/elisa-tech/lighthouse-oss/
+* Discord: https://chat.elisa.tech
 
 ***
 
 Collaborative editing: https://mensuel.framapad.org/p/lighthouse-oss-af5r?lang=en
-
-**Helpful links**
-Location of meeting minutes: https://github.com/elisa-tech/lighthouse-oss/wiki
-Mailing list: https://lists.elisa.tech/g/lighthouse
-Repository: https://github.com/elisa-tech/lighthouse-oss/
-Discord: https://chat.elisa.tech
 
