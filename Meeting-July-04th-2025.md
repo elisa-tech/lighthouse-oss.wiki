@@ -82,7 +82,7 @@
 ### Phrase small deliverables
 
    * Start with the quality engineering part of ISO 9001 to assess open Source project. It is not standardized and released in the market.
-       * It may be applied in a small 
+       * It may be applied in a small library.
    * Experiment: Take 2-3 papers, read them, extract best practices they mention. Document \& merge practices. Take a pilot, e.g. SW tool and try to find these things in that project.
    * Agree on aspect relevant from ISO 9001 and how the fit to Open Source Projects or not.
    * Anything we want to achieve until e/o August
