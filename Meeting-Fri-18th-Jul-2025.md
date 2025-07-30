@@ -1,4 +1,6 @@
-# Participants: Gabriele Paoloni, Leonardo Rossetti, Daniel Weingaertner, Wendi, Naoto Yamaguchi, Ivan Perez, Tu Thanh Nguyen, Eric Laurin, Michael Armbruster, Simone Weiss, Nicole Pappler
+# Participants: 
+
+Gabriele Paoloni, Leonardo Rossetti, Daniel Weingaertner, Wendi, Naoto Yamaguchi, Ivan Perez, Tu Thanh Nguyen, Eric Laurin, Michael Armbruster, Simone Weiss, Nicole Pappler
 
 # Topics:
 ## QMS presentation from Jul 4th meeting: https://github.com/elisa-tech/lighthouse-oss/pull/2
