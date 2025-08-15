@@ -1,10 +1,10 @@
 # Participants
 
-
    * Philipp Ahmann (Host)
+   * Wendi Urribarri
+   * Leonardo Rossetti
 
 # Previous participants
-
 
    * Philipp Ahmann (Host)
    * Naoto Yamaguchi
@@ -14,11 +14,9 @@
    * Hugo Cornelis
    * Sebastian Hetze
    * Karen Bennet
-   * Leonardo Rossetti
    * Nicole Pappler
    * Ivan Perez
    * Philippe Quere
-   * Wendi Urribarri
    * Roberto Paccapeli
    * Gabriele Paoloni (alternative host)
    * Eric Laurin
@@ -36,9 +34,9 @@
 ## Action items from last meeting(s)
 
 
-- **AI-Gab** to ask Min to create GDrive area
+- DONE: **AI-Gab** to ask Min to create GDrive area
   - https://drive.google.com/drive/folders/1MRq7-5fnGnB4Ve3pJn0coD4XeOMT_rbl
-- **AI-Wendi** to create a project agnostic template
+- DONE: **AI-Wendi** to create a project agnostic template
   - https://docs.google.com/spreadsheets/d/15d3uPwq5giIBigJUEPW5VF4Fnnpkmu1HNnD7Nr3HTtI/edit?gid=775777185#gid=775777185
 - **AI-Simone and AI-Michael** will create a spread sheet for Xen
 - **AI-Wendi** will create a spread sheet for LLVM
@@ -56,35 +54,40 @@
 
 ## Refine and distribute tasks for OSS project agnostic template workbook 
 
-
 - Based on: https://lists.elisa.tech/g/lighthouse/message/9
 - Link to sheet: https://docs.google.com/spreadsheets/d/15d3uPwq5giIBigJUEPW5VF4Fnnpkmu1HNnD7Nr3HTtI/
-- 
+- Template is a merger of the QMS structure and Practices worksheet.
+- Tasks: 
+  - Review the template sheet.
+  - Please add any other projects you think are relevant. 
+  - The "Description" column for the QMS aspects is currently empty. Anyone is welcome to add a description for each point!
 
 
 ## Phrase small deliverables
 
-
-   * Start with the quality engineering part of ISO 9001 to assess open Source project. It is not standardized and released in the market.
-       * It may be applied in a small library.
-   * Experiment: Take 2-3 papers, read them, extract best practices they mention. Document \& merge practices. Take a pilot, e.g. SW tool and try to find these things in that project.
-   * Agree on aspect relevant from ISO 9001 and how the fit to Open Source Projects or not.
-   * Anything we want to achieve until e/o August
+- Small deliverables can also mean members can work for 1h a week or 1h in two weeks to deliver a small piece of work.
+- Review and leave comments is also a small delivery.
 
 
 ## Financing (money and/or capacity) / Funding of the project 
 
-
-   * Any participation in pfp or leadership in adding it to pfp?
-   * Anyone taking first work packages?
-   * What limits you from contributions?
+- general money could be spend on resources, research (e.g. surveys or students)
+- Mentorship program from Linux Foundation (would require an actual mentor)
+- Workshops, conference participation, infratstructure
+- Support for administrative parts.
+- Investing time within the SIG is also a form of financing.
+- Pfps are an option, but also require commitment over a longer period of time.
+- Some survey responses indicated to allocate money to the topic. This means we need to show some good first results.
 
 
 ## AoB
 
 
-- OSS EU in Amsterdam August 25th to 27th.
+- OSS EU in Amsterdam August 25th to 27th. -> The SIG will be part of the Automotive Panel.
 - QMS slides presented by Gab and Roberto are merged into repo: https://github.com/elisa-tech/lighthouse-oss/blob/main/docs/decks/QMS%20structure.pptx
+- Topics for next meeting:
+  - What means active participation?
+  - Help on the workbook filling.
 
 
 ***
