@@ -54,7 +54,7 @@
 - Discord: Join ELISA via https://discord.gg/jpt7EmJv and go to #lighthouse-oss channel https://discord.com/channels/1389686660610134247/1389692224433950820
 
 
-### Refine and distribute tasks for OSS project agnostic template workbook 
+## Refine and distribute tasks for OSS project agnostic template workbook 
 
 
 - Based on: https://lists.elisa.tech/g/lighthouse/message/9
@@ -62,7 +62,7 @@
 - 
 
 
-### Phrase small deliverables
+## Phrase small deliverables
 
 
    * Start with the quality engineering part of ISO 9001 to assess open Source project. It is not standardized and released in the market.
@@ -72,7 +72,7 @@
    * Anything we want to achieve until e/o August
 
 
-### Financing (money and/or capacity) / Funding of the project 
+## Financing (money and/or capacity) / Funding of the project 
 
 
    * Any participation in pfp or leadership in adding it to pfp?
@@ -80,7 +80,7 @@
    * What limits you from contributions?
 
 
-### AoB
+## AoB
 
 
 - OSS EU in Amsterdam August 25th to 27th.
