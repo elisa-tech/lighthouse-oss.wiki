@@ -30,7 +30,6 @@
    * Fadi Labib
    * Daniel Haack
    * Mikel Azkarate
-   * Nicole Pappler
 
 # Topics & Notes
 
