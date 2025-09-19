@@ -1,19 +1,20 @@
 # Participants
 
    * Philipp Ahmann (Host)
-
+   * Gabriele Paoloni (alternative host)
+   * Wendi Urribarri
+   * Hugo Cornelis
+   * Karen Bennet
+   * Tu Thanh Nguyen
+   * Girish
+   * Simone Weiss
 
 # Previous participants
 
    * Philipp Ahmann (Host)
-   * Gabriele Paoloni (alternative host)
-   * Wendi Urribarri
    * Ivan Perez
-   * Hugo Cornelis
-   * Simone Weiss
    * Nicole Pappler
    * Michael Armbruster
-   * Tu Thanh Nguyen
    * Daniel Pisanu
    * Olivier Charrier   
    * Daniel Weingaertner
@@ -23,13 +24,14 @@
    * Yuya Okamoto
    * Hiroaki Shigehara
    * Sebastian Hetze
-   * Karen Bennet
    * Philippe Quere
    * Roberto Paccapeli
    * Eric Laurin
    * Fadi Labib
    * Daniel Haack
    * Mikel Azkarate
+   * Deena
+   * Naga (Timesys/Lynx)
 
 # Topics & Notes
 
@@ -37,37 +39,55 @@
 
 - **AI-Simone and AI-Michael** will create a spread sheet for Xen
   - Simone and Michael will sync. 
+  - Simone starts working on it. Considers to take a 2nd sheet for Yocto.
+  - Plan is to present the status during the ELISA Workshop in November for community discussions.
+  - **Make a 30% review and compare Xen with Yocto during next meeting**
 - **AI-Wendi** will create a spread sheet for LLVM
 - **AI-Daniel W.** and **AI-Ivan** will create a spread sheet for Linux 
 - **AI-Nicole** will create a spread sheet for Zephyr (later probably due to BW issues)
 - **AI-Gab** add a descriptions in Best practices sheet (as he anyway has to do it for another topic).
-  - DONE.
+  - DONE by Roberto. Could be reviewed.
 - **AI-Nicole** Invite Stefan to the next Elisa workshop. https://forms.gle/PrvR4JAEbCFQTVPy9
-  - DONE.
+  - DONE. Stefan confirmed he can travel.
 
 ## Continue any work on OSS project agnostic template workbook 
 
-- Template for filling: https://docs.google.com/spreadsheets/d/15d3uPwq5giIBigJUEPW5VF4Fnnpkmu1HNnD7Nr3HTtI
-- Daniel W.: Take the template and fill it with the things from Linux. Present what is already there.
-- Stefan's Thesis is now published
-  - Adding the content to the spreadsheet broke the template. -> Currently Wendi fixes the list.
-    - Updated template gets published by next week.
-  - Link to the thesis: https://researchrepository.ul.ie/entities/publication/e4b7b543-f927-4bad-8946-bca9454e48d0
+- Template for filling (new working document): https://docs.google.com/spreadsheets/d/1jR0oGQpwJTdThJAOtWP70GrdWSz7K-ol84j5BWX2h8g
+- Descriptions are added. Ready for review.
+- **AI-Philipp: Review the sheets "Practices" and "Common themes" and provide feedback to Wendi.**
+- Create a first small deliverable (report) out of the following artifacts:
+  - Template
+  - Common Theme & Practices
+  - First check with Xen & Yocto
+- The first deliverable can serve as a documentation for others. 
+- Paul Albertella discusses "definition of Quality" in OSEP-WG. It would be good to know the outcome. 
+  - New topic which came up recently.
+  - Overall, need to make sure, we are not creating too much overlap. Close alignment needed with OSEP, to keep consistency. 
+  - **AI-Philipp: Check with Paul where this is leading to.**
+  - Try to reuse the OSEP artifact. Also get it into the Glossary. 
+
 
 ## Financing (money and/or capacity) / Funding of the project 
 
-- general money could be spend on resources, research (e.g. surveys or students)
-- Mentorship program from Linux Foundation (would require an actual mentor)
-- Workshops, conference participation, infrastructure
-- Support for administrative parts.
-- Investing time within the SIG is also a form of financing.
-- Check with the companies from the survey, which actually considered funding the activity. 
+- Some people showed interest in funding during the survey.
+- What could be done to get a funding.
+- Funding was our way of getting long term invest.
+- We start making progress with template, listing projects.
+- From an abstract proposal we concretely drafting practices. 
+- Define checkpoint on regular intervals, if the interest in funding has grown. 
+- What is a good critical mass? --> LF says typically 3-4 paying members. 
+- Example:
+  - Buildroot (https://buildroot.org/) did not have an LTS. Sponsorship program was started. Going to conference and cooperate with core maintainers.
+  - The program helps to produce a service to existing customers to prepare a security service to customers.
+  - Not many sponsors and money, but very practical and provides benefits to buildroot overall.
+  - Important to search for tools in use for companies willing to pay for them. The tools are the commercial service offering.
 
 ## AoB
 
 - ELISA workshop (Nov 18 to 20 in Munich) topic proposal open: https://forms.gle/PrvR4JAEbCFQTVPy9
-  - One proposal: Status of Lighthouse-SIG 
-- List of OSS activities related to Functional Safety: https://docs.google.com/document/d/1lhhzFEcrGZPHxxBLfBg3EoVm_RZhEVtKvlKTiTXYLMc
+  - One proposal: Status of Lighthouse-SIG by Simone
+- **Check on status of OSS JP submissions during next meeting.**
+
 
 ***
 
