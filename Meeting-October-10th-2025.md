@@ -1,20 +1,21 @@
 # Participants
 
+   * Philipp Ahmann (Host)
+   * Gabriele Paoloni (alternative host)
+   * Hugo Cornelis
+   * Wendi Urribarri
+   * Tu Thanh Nguyen
 
+# Regrets
+
+   * Nicole Pappler
 
 # Previous participants
 
-   * Philipp Ahmann (Host)
-   * Philipp Ahmann (Host)
-   * Gabriele Paoloni (alternative host)
-   * Wendi Urribarri
-   * Hugo Cornelis
    * Karen Bennet
-   * Tu Thanh Nguyen
    * Girish
    * Simone Weiss
    * Ivan Perez
-   * Nicole Pappler
    * Michael Armbruster
    * Daniel Pisanu
    * Olivier Charrier   
@@ -48,6 +49,7 @@
 - **AI-Nicole** will create a spread sheet for Zephyr (later probably due to BW issues)
 - **AI-Philipp: Review the sheets "Practices" and "Common themes" and provide feedback to Wendi.
   - Added comments.
+  - Will go through another round.
 - **AI-Philipp:** Check with Paul where "definition of Quality" in OSEP-WG is leading to.
 
 ## Continue any work on OSS project agnostic template workbook 
@@ -58,16 +60,31 @@
   - Common Theme & Practices
   - First check with Xen & Yocto
 - The first deliverable can serve as a documentation for others. 
+- Reviewed the comments during the meeting.
+  - Hypothesis to check: Does the selection of a "strong copy left" or "permissive license" can impact the quality of the open source project?
+- What do we do once we fully filled a sheet. How to give an overall picture as maturity scale?
+  - This leads into the KPI element of the lighthouse work. -> **This can be a brainstorming session topic**
 
 ## Recent & upcoming engagements
 - eLSA Symposium -> Philipp
   - Safety critical open source landscape and approaches
+  - Similar set as draft for FOSDEM: https://drive.google.com/file/d/1m2Yw_zOTWwVJXrnTtQKGhVjQU1sWJD_6
 - ELISA WS in Munich -> Simone
+  - Agenda: https://elisa.tech/event/elisa-workshop-munich-2025/
 - Open Source Summit Japan -> Waitlist Philipp & Gab
+  - If we want to get off the waitlist, we need to ask a week in advance and short before to get it added.
+- Safety Critical Open Source Devroom under submission
+  - Could submit Lighthouse activities as proposal for the devroom.
 
 
 ## AoB
-
+- Standards
+  - Top-Down from standard, but Open Source is organic with bottom up.
+  - The TOP also means industry leaders.
+  - There is nothing like "the Linux kernel" some are close to mainline and some are far away. 
+  - Does this mean a need for evolving Safety standards better fit to modern software development?
+    - Allow agile SW development (rather than e.g. be ASPICE compliant only in ISO 26262)
+    - Consider per-existing software also for certain complexity.
 
 ***
 
