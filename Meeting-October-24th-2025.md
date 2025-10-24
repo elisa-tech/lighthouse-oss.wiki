@@ -1,6 +1,11 @@
 # Participants
 
-
+   * Philipp Ahmann (Host)
+   * Gabriele Paoloni (alternative host)
+   * Wendi Urribarri
+   * Simone Weiss
+   * Daniel Weingaertner
+   * Nicole Pappler (2nd half)
 
 # Regrets
 
@@ -8,20 +13,14 @@
 
 # Previous participants
 
-   * Philipp Ahmann (Host)
-   * Gabriele Paoloni (alternative host)
    * Hugo Cornelis
-   * Wendi Urribarri
    * Tu Thanh Nguyen
-   * Nicole Pappler
    * Karen Bennet
    * Girish
-   * Simone Weiss
    * Ivan Perez
    * Michael Armbruster
    * Daniel Pisanu
    * Olivier Charrier   
-   * Daniel Weingaertner
    * Vinicius Tadeu Zein
    * Leonardo Rossetti 
    * Naoto Yamaguchi
@@ -55,7 +54,45 @@
 - **AI-Philipp:** Check with Paul where "definition of Quality" in OSEP-WG is leading to.
 
 ## 30% review and compare Xen with Yocto
--
+- Simone shares a local copy which will be added to the 
+- Yocto not yet on same state compared to Xen.
+- Follows the style Wendi prepared for LLVM.
+- Maturity level is left out intentionally.
+- insights.linuxfoundation.org is helpful to identify certain aspects.
+  - See e.g.: https://insights.linuxfoundation.org/project/yocto/security
+- Documentation seem to be transparent, but sometimes you have some loose ends, e.g. for evolution of security vulnerability.
+  - Unclear status of vulnerabilities
+    - https://xenproject.org/about/security-policy/ 
+    - https://xenbits.xen.org/xsa/
+    - xsa are in discussion on mailing list, if everything is covered. 
+      - e.g. publish things where they are not sure about exploits is a topic on the mailing list.
+- Work will be presented in Mid of November during ELISA workshop
+- **Maturity level is something for further discussion**
+  - Need to agree on common rating for consistency
+  - Wendi did some very rough initial rating as a discussion base (Limited, Good, Strong)
+    - In discussion with LLVM community if things make sense.
+    - Feedback from community is very positive. Some openness also to look into proposals. 
+- Is SBOM a best practice as many people in the community do not know about it yet.
+- Maturity levels of Limited, Good, Strong could be combined with numbers and explanation.
+  - Limited:
+    - evidence is there that it is executed
+    - it should be described in some form of project documentation (mailing list is documentation)
+  - Good:
+    - confident that is is done more than once
+    - information is not outdated or never updated
+    - evidence is there that the community follows the practice
+  - Strong:
+    - aspect/area is enforced by tool 
+    - available data on practice is visualized and regularly monitored
+    - independence in checking
+- Maturity can mean something different based on the criteria evaluated.
+- Suitability of the practices in place and how it is used in the project.
+- Other may already have definitions for this CMMI, ASPICE, OpenSSF, Eclipse, Trustable
+- How sure can you be that guidelines are followed? Unless you have not automated/enforced the check, you cannot be convinced.
+- In mature Open Source project you can assume about 100% of projects will have a review model for commits (no rule without exceptions: The maintainer)
+- Maturity is mainly on the maturity of our best practice hypothesis. The KPI will rate on the project as a second stage.
+- Put Maturity level in the spreadsheet.
+
 
 ## Continue any work on OSS project agnostic template workbook 
 
@@ -66,7 +103,8 @@
 
 ## AoB
 - Safety Critical Open Source submitted to FOSDEM
-- 
+- Wendi will speak about LLVM and Lighthouse-SIG at Eclipse SDV Community Meetup in Yokohama Dec 11th
+  - Wendi will talk also at OSS JP the day before: https://sched.co/29FpL
 
 ***
 
