@@ -1,15 +1,16 @@
 # Participants
 
    * Philipp Ahmann (Host)
-
-# Regrets
-
    * Wendi Urribarri
    * Simone Weiss
    * Nicole Pappler
    * Daniel Weingaertner
    * Hugo Cornelis
    * Karen Bennet
+
+# Regrets
+
+   * Gabriele Paoloni
 
 # Previous participants
 
