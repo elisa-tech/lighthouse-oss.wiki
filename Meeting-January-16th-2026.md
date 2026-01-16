@@ -52,6 +52,8 @@
 
 ## Recap 2025 & Plan 2026
 
+
+
 ## Discord discussion: Scope and intended outcome & What is on the radar for 2026
 - Originally: Start from publications, quality standards and OSS projects.
 - Missed: Existing best practices framework were not evaluated.
