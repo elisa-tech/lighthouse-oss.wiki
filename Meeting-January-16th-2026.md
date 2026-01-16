@@ -40,10 +40,7 @@
 ## Action items from last meeting(s)
 
 - **AI-Simone will create a spread sheet for Xen
-  - ~~Simone and Michael will sync.~~
-  - Simone starts working on it. Considers to take a 2nd sheet for Yocto.
-  - Plan is to present the status during the ELISA Workshop in November for community discussions.
-  - **Make a 30% review and compare Xen with Yocto during next meeting**
+  - presented status during ELISA WS in November
 - **AI-Daniel W.** and **AI-Ivan** will create a spread sheet for Linux 
 - **AI-Nicole** will create a spread sheet for Zephyr (later probably due to BW issues)
 - **AI-Philipp: Review the sheets "Practices" and "Common themes" and provide feedback to Wendi.
