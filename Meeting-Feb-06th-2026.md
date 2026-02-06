@@ -1,12 +1,16 @@
 # Participants
 
    * Philipp Ahmann (Host)
+   * Wendi Urribarri
+   * Simone Weiss
+   * Gabriele Paoloni
 
 # Regrets
 
 
 # Previous participants
 
+   * Gabriele Paoloni
    * Daniel Weingaertner
    * Hugo Cornelis
    * Wendi Urribarri
@@ -60,16 +64,30 @@
   - For process robustness could be cross checked with what ASPICE defines and adopted to Open Source language/practices
   - Higher ASPICE levels to have a process for the process improvement is part of ASPICE. Check how this relates to OSS projects.
     - OSS project may have something like a yearly review and improvement parts. To improve the process.
+- Update discussed today: https://docs.google.com/spreadsheets/d/1jR0oGQpwJTdThJAOtWP70GrdWSz7K-ol84j5BWX2h8g
+- Process vs. evidence are now better separated.
+- Is the rule stable over time? -> If the process does not change, this can be a good and bad indicator, as there is room to improve, but may be kept very stable over time for a mature project.
+  - Not stable changes randomly. -> bad
+  - Stable and mature low frequency of change. -> good
+  - Stable but project not mature. -> bad?
+  - Stable and improved is some good form of instability. -> good
+- Initial judgement may be impacted by separation of process and evidence. E.g. maybe something was very clearly stated, but not really lived by many evidences.
+- Is evidence a stronger indicator than process? Imagine a process is not written down, but when a maintainer enforces it e.g. for all commits, but does not define a rule. This can still create high quality, but not a strong described process
+- When reading through it and come up with questions discuss directly on Discord for fast turnaround times.
 
 ## What is needed to create a standard
 - Notes from last meeting:
-  - There is a standard which helps to describe a standard to follow ISO standard rules. (Roberto once briefly explained this in one of the SIG meetings.)
+  - There is a "standard" which helps to describe a standard to follow ISO standard rules. (Roberto once briefly explained this in one of the SIG meetings.)
     - Roberto can support in drafting as he is doing standards since a long time.
     - Follow the standard guidelines by the standard issuing organization.
   - Joint Development Foundation https://jointdevelopment.org/ may help to create the standard as they did for OpenChain https://en.wikipedia.org/wiki/ISO/  IEC_5230.
+- Next step: Reach out to JDF and OpenChain to ask them "what homework do we have to do before starting to write a standard?"
 
 ## AoB
-- ...
+- Embedded Recipes is happening end of May. See: https://embedded-recipes.org/2026/
+- Next ELISA workshop is under planning: https://linuxfoundation.research.net/r/ELISA_Workshop_2026
+- ELISA Glossary: https://github.com/elisa-tech/directory/pull/10
+- Philipp talked to Dawn Foster from CHAOSS durning FOSDEM and informed her about our group and idea to check and improve existing best practices.
 
 
 ***
