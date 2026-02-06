@@ -4,13 +4,6 @@
 
 # Regrets
 
-   * Daniel Weingaertner
-   * Hugo Cornelis
-   * Wendi Urribarri
-   * Gabriele Paoloni
-   * Tu Thanh Nguyen
-   * Nicole Pappler
-   * Simone Weiss
 
 # Previous participants
 
