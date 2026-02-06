@@ -38,16 +38,14 @@
 
 ## Action items from last meeting(s)
 
-- ~~**AI-Simone will create a spread sheet for Xen~~
-  - presented status during ELISA WS in November
-  - **DONE.**
 - **AI-Daniel W.** and **AI-Ivan** will create a spread sheet for Linux 
   - Kate has some paper on best practices for Linux which was considered for Zephyr.
   - Daniel will drop a message to Kate.
 - **AI-Nicole** will create a spread sheet for Zephyr (later probably due to BW issues)
-- **AI-Philipp: Review the sheets "Practices" and "Common themes" and provide feedback to Wendi.
+- **AI-Philipp:** Review the sheets "Practices" and "Common themes" and provide feedback to Wendi.
   - Will go through another round.
 - **AI-Philipp:** Check with Paul where "definition of Quality" in OSEP-WG is leading to.
+  - Topic for 2026. Aligned on it during TSC. Will make it an item for 2026 annual update.
 - **AI:** Put maturity level in the spreadsheet.
   - For details see meeting minutes: https://github.com/elisa-tech/lighthouse-oss/wiki/Meeting-October-24th-2025
   - Something to look at and finalize beginning of 2026
