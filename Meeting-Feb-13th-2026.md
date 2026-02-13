@@ -1,7 +1,8 @@
 # Participants
 
    * Philipp Ahmann (Host)
-
+   * Nicole Pappler
+   * Wendi Urribarri
 
 # Regrets
 
@@ -49,10 +50,34 @@
 ## Review "Process Robustness" and "Evidence Confidence"
 - From past meeting minutes: Maturity is mainly on the maturity of our best practice hypothesis. The KPI will rate on the project as a second stage.
 - https://docs.google.com/spreadsheets/d/1jR0oGQpwJTdThJAOtWP70GrdWSz7K-ol84j5BWX2h8g/edit?gid=729577778#gid=729577778
-- 
+- Question from last time: Shouldn't evidence be higher rated than a process robustness?
+- Rationale: High quality projects under single maintainer governance may have everything described in the way how they create releases and accept contributions without any formal documentation about all details as they are the one maintaining this in their head.
+- Is the CI pipeline already "a process" and the documentation of the CI a proper "description"
+  - Many things can be hidden in CI and scripts, which are hard to understand.
+- If we see "2 - Consistent evidence" this would mean that we definitely have "1 - Implicit"
+- The names for maturity level can be rephrased as they are not really match "maturity"
+  - 0 - Absent  -> No
+  - 1 - Limited -> Limited
+  - 2 - Good -> Established 
+  - 3 - Strong -> Advanced
+  - 4 - Excellent -> Excellent
+- **Collect feedback on this by community during next meeting**
+- Question during reevaluating the matrix: "Why do we need a process at all in OSS?"
+  - Can we identify something in the paper? --> 2020 paper tells why process is important. 
+  - Good question for OSEP WG to check with Pete and Paul. 
+  - The answer to this question can become a "small deliverable" of the SIG
+  - Ideas:
+    - Enabling consistent onboarding. Transparency. Assessments. 
+    - Contributions have a purpose and they should be correct.
+    - Example SPDX and Zephyr have completely different workflows, but both are correct.
+    - The automation will give you no hint on what is expected. 
+    - Explainability of expectations on how things look like. 
+    - Processes are the documentation for the evidences and objections!
+    - Processes onboard you to a project without (extensive) need to interact with a project member directly.
+  - Writing process for the evidences is reactive, writing process for expectations is proactive.
 
 ## AoB
-- ...
+- Slides from SIG WG update: https://drive.google.com/file/d/13JrCp85e3kj3r23kGLn5lNISzoCRq64u/view?usp=sharing
 
 
 ***
