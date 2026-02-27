@@ -1,8 +1,6 @@
 # Participants
 
    * Philipp Ahmann (Host)
-   * Nicole Pappler
-   * Wendi Urribarri
 
 # Regrets
 
@@ -46,6 +44,7 @@
   - For details see meeting minutes: https://github.com/elisa-tech/lighthouse-oss/wiki/Meeting-October-24th-2025
   - Something to look at and finalize beginning of 2026
 - **AI-Philipp:** Add OSS NA presentation about Lighthouse SIG to ELISA directory: https://directory.elisa.tech/conferences/index.html
+  - Created: https://github.com/elisa-tech/directory/pull/19
 
 ## Review "Process Robustness" and "Evidence Confidence"
 - From past meeting minutes: Maturity is mainly on the maturity of our best practice hypothesis. The KPI will rate on the project as a second stage.
