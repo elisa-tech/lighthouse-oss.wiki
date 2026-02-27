@@ -1,6 +1,8 @@
 # Participants
 
    * Philipp Ahmann (Host)
+   * Daniel Weingaertner
+   * Nicole Pappler
 
 # Regrets
 
@@ -9,7 +11,6 @@
 # Previous participants
 
    * Gabriele Paoloni
-   * Daniel Weingaertner
    * Hugo Cornelis
    * Wendi Urribarri
    * Simone Weiss
@@ -43,40 +44,31 @@
 - **AI:** Put maturity level in the spreadsheet.
   - For details see meeting minutes: https://github.com/elisa-tech/lighthouse-oss/wiki/Meeting-October-24th-2025
   - Something to look at and finalize beginning of 2026
-- **AI-Philipp:** Add OSS NA presentation about Lighthouse SIG to ELISA directory: https://directory.elisa.tech/conferences/index.html
+- ~~**AI-Philipp:** Add OSS NA presentation about Lighthouse SIG to ELISA directory: https://directory.elisa.tech/conferences/index.html~~
   - Created: https://github.com/elisa-tech/directory/pull/19
+  - Approved by Nicole and merged. 
 
 ## Review "Process Robustness" and "Evidence Confidence"
 - From past meeting minutes: Maturity is mainly on the maturity of our best practice hypothesis. The KPI will rate on the project as a second stage.
 - https://docs.google.com/spreadsheets/d/1jR0oGQpwJTdThJAOtWP70GrdWSz7K-ol84j5BWX2h8g/edit?gid=729577778#gid=729577778
-- Question from last time: Shouldn't evidence be higher rated than a process robustness?
-- Rationale: High quality projects under single maintainer governance may have everything described in the way how they create releases and accept contributions without any formal documentation about all details as they are the one maintaining this in their head.
+- Further considerations for next meeting:
+  - Review matrix for ``derived maturity`` value in ``Guidance`` sheet!
+  - Write a post about "Why do we need a process at all in OSS?" (See minutes from previous meeting: https://github.com/elisa-tech/lighthouse-oss/wiki/Meeting-Feb-13th-2026)
 - Is the CI pipeline already "a process" and the documentation of the CI a proper "description"
   - Many things can be hidden in CI and scripts, which are hard to understand.
 - If we see "2 - Consistent evidence" this would mean that we definitely have "1 - Implicit"
-- The names for maturity level can be rephrased as they are not really match "maturity"
-  - 0 - Absent  -> No
-  - 1 - Limited -> Limited
-  - 2 - Good -> Established 
-  - 3 - Strong -> Advanced
-  - 4 - Excellent -> Excellent
+
 - **Collect feedback on this by community during next meeting**
-- Question during reevaluating the matrix: "Why do we need a process at all in OSS?"
-  - Can we identify something in the paper? --> 2020 paper tells why process is important. 
-  - Good question for OSEP WG to check with Pete and Paul. 
-  - The answer to this question can become a "small deliverable" of the SIG
-  - Ideas:
-    - Enabling consistent onboarding. Transparency. Assessments. 
-    - Contributions have a purpose and they should be correct.
-    - Example SPDX and Zephyr have completely different workflows, but both are correct.
-    - The automation will give you no hint on what is expected. 
-    - Explainability of expectations on how things look like. 
-    - Processes are the documentation for the evidences and objections!
-    - Processes onboard you to a project without (extensive) need to interact with a project member directly.
-  - Writing process for the evidences is reactive, writing process for expectations is proactive.
+  - The names for maturity level can be rephrased as they are not really match "maturity"
+    - 0 - Absent  -> No
+    - 1 - Limited -> Limited
+    - 2 - Good -> Established 
+    - 3 - Strong -> Advanced
+    - 4 - Excellent -> Excellent
 
 ## AoB
-- 
+- Align on a pre-meeting before safe.tech
+- Meet at embedded world.
 
 
 ***
