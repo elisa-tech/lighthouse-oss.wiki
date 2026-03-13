@@ -7,6 +7,7 @@
 # Regrets
 
    * Gabriele Paoloni
+   * Wendi Urribarri
 
 # Previous participants
 
