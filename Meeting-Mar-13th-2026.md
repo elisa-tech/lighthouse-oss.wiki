@@ -1,12 +1,17 @@
 # Participants
 
    * Philipp Ahmann (Host)
+   * Simone Weiss
+   * Nicole Pappler
+   * Daniel Weingaertner
 
 # Regrets
 
+   * Wendi Urribarri
 
 # Previous participants
 
+   * Daniel Weingaertner
    * Gabriele Paoloni
    * Hugo Cornelis
    * Wendi Urribarri
@@ -44,25 +49,25 @@
 
 
 ## Review "Process Robustness" and "Evidence Confidence"
-- From past meeting minutes: Maturity is mainly on the maturity of our best practice hypothesis. The KPI will rate on the project as a second stage.
 - https://docs.google.com/spreadsheets/d/1jR0oGQpwJTdThJAOtWP70GrdWSz7K-ol84j5BWX2h8g/edit?gid=729577778#gid=729577778
-- Further considerations for next meeting:
-  - Review matrix for ``derived maturity`` value in ``Guidance`` sheet!
-  - Write a post about "Why do we need a process at all in OSS?" (See minutes from previous meeting: https://github.com/elisa-tech/lighthouse-oss/wiki/Meeting-Feb-13th-2026)
-- Is the CI pipeline already "a process" and the documentation of the CI a proper "description"
-  - Many things can be hidden in CI and scripts, which are hard to understand.
-- If we see "2 - Consistent evidence" this would mean that we definitely have "1 - Implicit"
-
-- **Collect feedback on this by community during next meeting**
-  - The names for maturity level can be rephrased as they are not really match "maturity"
+- Feedback on maturity level:
     - 0 - Absent  -> No
     - 1 - Limited -> Limited
     - 2 - Good -> Established 
-    - 3 - Strong -> Advanced
+    - 3 - Strong -> Sophisticated
     - 4 - Excellent -> Excellent
+- Fully exercised "Step 3" maturity matrix for fields.
+  - Evidence is stronger than process
+  - Our activity will help to move from left to higher levels on the right (process)
+  - Come closer to the Auditor view who have stronger perspective from process and miss the formal documented evidence.
+- Further considerations for next meeting:
+  - Write a post about "Why do we need a process at all in OSS?" (See minutes from previous meeting: https://github.com/elisa-tech/lighthouse-oss/wiki/Meeting-Feb-13th-2026)
 
 ## AoB
-- Align on a pre-meeting before safe.tech
+- Next ELISA workshop set from June 9th to 11th in London
+- Info: Funding on cyber-security in Bavaria is currently open, e.g. compliance/CRA is fitting there. Requires location in Bavaria.
+  - https://www.iuk-bayern.de/dokumente/sonstige-dokumente/202603a-bkm-cysi.pdf 
+- Other funding: EU Horizon? German funding (BMWE)? -> Keeping an eye open on what happens to look for opportunities.
 
 
 ***
