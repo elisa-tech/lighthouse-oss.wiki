@@ -1,6 +1,10 @@
 # Participants
 
    * Philipp Ahmann (Host)
+   * Daniel Weingaertner
+   * Wendi Urribarri
+   * Nicole Pappler
+   * Tu Thanh Nguyen
 
 # Regrets
 
@@ -46,31 +50,37 @@
 
 ## Review "Process Robustness" and "Evidence Confidence"
 - https://docs.google.com/spreadsheets/d/1jR0oGQpwJTdThJAOtWP70GrdWSz7K-ol84j5BWX2h8g/edit?gid=729577778#gid=729577778
-- Feedback on maturity level:
-    - 0 - Absent  -> No
-    - 1 - Limited -> Limited
-    - 2 - Good -> Established 
-    - 3 - Strong -> Sophisticated
-    - 4 - Excellent -> Excellent
-- Fully exercised "Step 3" maturity matrix for fields.
-  - Evidence is stronger than process
-  - Our activity will help to move from left to higher levels on the right (process)
-  - Come closer to the Auditor view who have stronger perspective from process and miss the formal documented evidence.
-- Further considerations for this meeting:
+- Reviewed and cross checked "Step 3" maturity matrix with minor adjustments compared to last meeting. 
+- Step 3 is now double reviewed and will be kept for now as "final".
+- Step 1 and 2 were used to argue step 3 and also have been reviewed.
+- Renamed Guideline sheet and removed the "(proposed)" to make it an agreed and reviewed version.
+- Further considerations for next meeting:
   - Write a post about "Why do we need a process at all in OSS?" (See minutes from previous meeting: https://github.com/elisa-tech/lighthouse-oss/wiki/Meeting-Feb-13th-2026)
 
-## OCX presentation
+## OCX presentation on April 23rd
 - Title: Making Open Source Best Practices Visible for Quality-Driven Regulated Industries
 - [Link to session
 ](https://www.ocxconf.org/event/2026/agenda?session=2cd1780c-3940-4b86-b399-e61093a33104&shareLink=true)
 - What to include, what not to include
+  - Mention existing frameworks as extension and to compare. Point to: "More in next ELISA workshop"
+  - Include the work from Simone (Munich workshop) and some part from Wendi (December Eclipse Meetup)
+  - Evidence & Maturity
+  - Show approach with the ISO9001 to cluster groups
+  - Paper used to come to checking criteria.
+  - Example evidences challenging our criteria via Xen, Yocto, LLVM, ...
 - Review draft during next meeting
 
 ## ELISA Workshop
-- What do we want to submit to CfP?
+- Start on June 9th after lunch and end on 11th at lunch time.
+- What do we want to submit to CfP based on Lighthouse SIG?
+  - Wendi: Framework comparison as 2026 topic "Existing records of best practices"
+    - Philipp can/wants to support. Simone may also want to look into it. Need to check back with her.
+  - Philipp: "Why do we need a process at all in OSS". -> matches the stream of Gab & Kate on requirements.
+  - Nicole wants to submit a starter for discussion on assumptions and safety manual. --> relates to Xen, Zephyr and SPDX
+- Link to add response: https://elisa.tech/event/elisa-workshop-london-2026/
 
 ## AoB
-- 
+- Next meeting will be in two weeks with DST. Join when it shows up in your calendar.
 
 
 
