@@ -1,9 +1,12 @@
 # Participants
 
    * Philipp Ahmann (Host)
+   * Daniel Weingaertner
+   * Gabriele Paoloni
 
 # Regrets
 
+   * Nicole Pappler
 
 # Previous participants
 
@@ -49,8 +52,15 @@
   3. which kind of evidence they expect (manual, automated, mixed) --> framework specific sheet
   4. ease of consumption of collected evidence to use it further. --> in overall/overview sheet
   5. additional practices not related to an open source software development model --> framework specific sheet
+- Taking an initial look into Trustable
+  - There are many good practices, but the ones we select should also be practiced by OSS projects.
+  - We should just take those where multiple evidences exist. 
+  - Instead of looking into the description it may be better to look into the "Checklist" of every assertion.
+- Our best practices are wider than the quality of the source code
+  - Example limiting the bus factor is on a product level and not directly on the quality of an open source project.
+  - Focus on best practices which help when using OSS in regulated & safety critical projects which operate and demand quality standards.
 
-## Write a post about "Why do we need a process at all in OSS?
+## Write a post about "Why do we need a process at all in OSS? [Skipped]
 - See minutes from previous meeting: https://github.com/elisa-tech/lighthouse-oss/wiki/Meeting-Feb-13th-2026)
 - Agenda for next meeting?
 
