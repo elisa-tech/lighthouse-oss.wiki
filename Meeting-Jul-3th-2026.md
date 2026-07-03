@@ -2,10 +2,10 @@
 * Gabriele Paoloni
 * Nicole Pappler
 * Tu Thanh Nguyen
+* Wendi Urribarri
 
 # Regrets
 # Previous participants
-* Wendi Urribarri
 * Philipp Ahmann (Host)
 * Nicole Pappler
 * Wendi Urribarri
