@@ -1,7 +1,9 @@
 # Participants
 
 * Philipp Ahmann (Host)
-
+* Nicole Pappler
+* Wendi Urribarri
+* Simone Weiss
 
 # Regrets
 
@@ -47,20 +49,11 @@
 
 ## Checklist flyer for OSS EU
 
-- Create a checklist flyer which can be filled and thrown into a box as a response.
-  - It can be used to explain what we do, also as a take along home and also to respond.
-  - Have also the option what is wrong, missing, comment. 
-  - Give context to the reader.
-  - Use the markdown content as a base on how to create a readable document.
-- **Discuss about details on the content and layout.** 
-- Min mentioned it would be good to have something printable by Mid of September. (Worst case we print on our own)
-  - Maybe use a QR code + short URL which points to the checklist, so that it can be filled out on PC or phone. 
-- Short survey in presentation:
-  - project worth assessing.
-  - which practices are important. 
-- **Can we take a screen to collect ideas via slido or similar?**
+- Created a draft form in google forms and agreed on questions.
+- Things to do: Design a postcard/business-card with QR code and Short URL
+- Consider Slido or similar to present something at the booth.
 
-## Discuss issue #5 - md templates
+## Discuss issue #5 - md templates [SKIPPED]
 - AI: Check with Simone, if the examples can be shared directly so that we can play with it.
   - Can be her GitHub or we offer some playground within ELISA lighthouse.
 - What we need anyway is to transfer the spreadsheet into plain text either in "strictDoc" format or "sara" format.
@@ -69,7 +62,7 @@
   - Transfer the spreadsheet to a format
   - Benefit is that Sara language is still simply rendered in markdown (even within GitHub)
 
-## AoB
+## AoB [SKIPPED]
 
 - **Next meeting:** How is the checklist fitting to what Arthit is already doing/planning for AI parts. Where can both sides benefit? 
 - Pick up topic from previous meetings:
