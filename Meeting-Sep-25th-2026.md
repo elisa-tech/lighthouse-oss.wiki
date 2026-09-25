@@ -1,7 +1,9 @@
 # Participants
 
 * Philipp Ahmann (Host)
-
+* Oscar Slotosch
+* Wendi Urribarri
+* Nicole Pappler
 
 # Regrets
 
@@ -48,13 +50,37 @@
 ## Checklist survey finalization for OSS EU
 
 - Created a draft form in google forms and agreed on questions.
-- Things to do: Design a postcard/business-card with QR code and Short URL
-- Consider Slido or similar to present something at the booth.
+- Business card prepared in the meeting and shared with Susan & Min
 
 ## Detail out technical initiative proposal
-- 
+- https://github.com/elisa-tech/tsc/issues/97
+- Proposal was ranked highest to get funds from ELISA
+- Funding shall start early 2027
+- Questions to be answered for our proposal: 
+  1. What are the dependencies on the proposal to be clear on usability and deployability of the results?
+    - Result will be an academic paper with a white paper published on ELISA web page and presentation at ELISA workshop or OSS Summit.
+    - Documentation will be placed in the Lighthouse SIG repository. 
+    - Anything that can be automated could end in a dashboard, script, similar which would be hosted in ELISA (eventually tools) repo.
+    - Criteria and commonalities of quality standards as a basis for further analysis of future quality standards.
+    - Information about fitness of existing quality standards to argue/deal with open source best practices.
+    - Dependency: The person executing the work needs to have access to the standards. 
+    - Rate and extend the initial list of quality standards identified by Lighthouse-OSS SIG.
+    - Check for defacto standards which do not have a "number" from e.g. IEEE or ISO (like SWEBOK). 
+  2. To which criteria is this "deliverable" usable for safety?
+    - The results provide a path where quality standards can be suitable and applicable to open source best practices.
+    - Many safety integrity standard request a quality management as entry point for safety critical work.
+  3. detailed budgetary figures and justification
+    - Taking option as PhD or as Master
+    - 10k USD for 6 month 
+    - Working students in Germany will also have a minimal hourly rate, calculating with 20EUR results in a similar range of 10k USD: 
+  4. implementation plans and timelines
+    - Finding candidate 2-3 month
+    - Execution 3-6 month
+  5. industry impact statements
+- The detailing of the proposals are used as input for the governing board and the budgetary plans of the ELISA fund in 2027
+- Philipp will meet Dirk Riehle in Göttingen at the eLSA Symposium next week to check about how to conduct work with university and what they expect as necessary input.
 
-## Discuss issue #5 - md templates
+## Discuss issue #5 - md templates [SKIPPED]
 - AI: Check with Simone, if the examples can be shared directly so that we can play with it.
   - Can be her GitHub or we offer some playground within ELISA lighthouse.
 - What we need anyway is to transfer the spreadsheet into plain text either in "strictDoc" format or "sara" format.
@@ -63,19 +89,14 @@
   - Transfer the spreadsheet to a format
   - Benefit is that Sara language is still simply rendered in markdown (even within GitHub)
 
-## AoB [SKIPPED]
+## AoB
 
 - **Next meeting:** How is the checklist fitting to what Arthit is already doing/planning for AI parts. Where can both sides benefit? 
-- Pick up topic from previous meetings:
-  - https://github.com/elisa-tech/wg-osep/pull/59 comments:
-  - The OSEP WG meeting clarified that the doc comes from the OSEP WG position and that upstream
-    Linux has no sufficient evidences to support a systematic capability claim.
-    However it seems that the direction taken lead to the only possible conclusion of applying
-    ASIL decomposition and safety scope reduction of the Kernel baseline; while this is a valid
-    conclusion in the short term, it risks to hide the long term goal work being done by other WG
-    and by other projects (e.g. SPDX) to reduce the overall Linux technical debt and hence to allow
-    other usage scenarios.
-  - A.I.: Gab to write an email to both WGs mailing lists to see if/how we can address the concern above
+- ELISA is sponsor for OSS Japan, so we can also run the survey there with remaining business cards, in case we like.
+- Due to OSS EU on October 9th we will skip the working group meeting.
+- Oscar is checking internally, if Validas is able to host the ELISA project workshop considered Nov 10th to 12th, currently also under evaluation are Helsinki (Nvidia), Barcelona (Super Computing Center), US (NASA)
+- Philipp will present Lighthouse-SIG work also at the Exida Symposium end of October
+
 
 ***
 
