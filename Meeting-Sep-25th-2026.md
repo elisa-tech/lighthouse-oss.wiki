@@ -41,10 +41,9 @@
   - Kate mentioned interest in filling the spreadsheet for Zepyhr, received via Wendi
 - AI-Philipp: Check with Paul where "definition of Quality" in OSEP-WG is leading to.
   - Philipp still needs to join meeting and discuss with Paul. Maybe OSS EU is a good time to continue.
-- ~~AI-Nicole: We may want to consider AI as well. Active offer by Arthit Suriyawongkul to support us, as he is doing the same thing for AI as we do for OSS.~~
-  - Closing this item as Arthit joined the meeting
 - AI-Daniel: Reach out to Dirk Riehle to check if we can get university support.
   - Message dropped, will get more concrete once we know, if the technical initiative proposal is accepted by TSC.
+  - Can progress now. Philipp will try to talk to Dirk during eLSA symposium
 - AI-Philipp: Check with Min about the OTH Regensburg who is our contact as Associate member.
 
 ## Checklist survey finalization for OSS EU
