@@ -1,6 +1,12 @@
 # Participants
 
 * Philipp Ahmann (Host)
+* Nicole Pappler
+* Wendi Urribarri
+* Daniel Weingaertner
+* Simone Weiss
+* Tu Thanh Nguyen
+* hj jo
 
 # Regrets
 
@@ -47,6 +53,7 @@
 
 - Created a draft form in google forms and agreed on questions.
 - Business card prepared in the meeting and shared with Susan & Min
+- Have a LinkedIn post to collect connections. 
 
 ## Feedback on technical initiative proposal
 - https://github.com/elisa-tech/tsc/issues/97
@@ -61,12 +68,14 @@
   - Base on the example provided by Sara: https://github.com/cledouarec/sara/tree/main/examples/smart-home
   - Transfer the spreadsheet to a format
   - Benefit is that Sara language is still simply rendered in markdown (even within GitHub)
+- Simone will pick up the transfer of the WIP practices to sara yaml format and place it into "checklist" folder next to docs in lighthouse repo. 
 
 ## AoB
 
 - **Next meeting:** How is the checklist fitting to what Arthit is already doing/planning for AI parts. Where can both sides benefit? 
 - ELISA is sponsor for OSS Japan, so we can also run the survey there with remaining business cards, in case we like.
-- Philipp presented Lighthouse-SIG work at the Exida Symposium this week
+- Philipp presented Lighthouse-SIG work at the Exida Symposium this week. His slides will be uploaded to gdrive.
+- Wendi got good response LLVM with many questions on lighthouse practices
 
 
 ***
