@@ -46,17 +46,17 @@
 - ~~AI-Philipp: Check with Min about the OTH Regensburg who is our contact as Associate member.~
   - Closing this AI as there will be hard times to execute the task in a university.
 
-## Checklist survey from OSS EU
+## Checklist survey continuation
 
 - LinkedIn post pending.
 - Run survey also at OSS Japan.
 
-## Feedback on technical initiative proposal
+## Further steps on technical initiative proposal
 - https://github.com/elisa-tech/tsc/issues/97
 - Can we have a multi user subscription to a standards portal which would help us?
 - Need to come to a plan how to tackle it next year.
 
-## Discuss issue #5 - md templates 
+## Discuss issue #5 - Transfer spreadsheet to md
 - Review PR:  https://github.com/elisa-tech/lighthouse-oss/pull/12
 
 ## AoB
