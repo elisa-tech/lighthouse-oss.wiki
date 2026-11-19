@@ -1,10 +1,7 @@
 # Participants
 
 * Philipp Ahmann (Host)
-* Oscar Slotosch
-* Victor Lu
-* Wendi Urribarri
-* Nicole Pappler
+
 
 # Regrets
 
