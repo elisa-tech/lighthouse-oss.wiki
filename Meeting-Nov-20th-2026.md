@@ -44,7 +44,8 @@
   - pdf: https://github.com/elisa-tech/lighthouse-oss/blob/main/docs/decks/presentations/2026-10-28-exida-symposium-philipp-ahmann.pdf
   - source: https://github.com/elisa-tech/lighthouse-oss/blob/main/docs/decks/2026-exida-symposium-philipp-ahmann-FINAL.pptx
 - AI-Philipp: Align to have the survey also as LinkedIn post and for OSS Japan
-  - Request sent to Susan with Mae and Min in Cc
+  - LinkedIn Post done: https://lnkd.in/p/eaDtcx_v
+  - OSS Japan pending
 - AI: Create a plan on the technical initiative proposal how to resolve bottlenecks 
 
 ## Discuss issue #5 - Transfer spreadsheet to md
@@ -54,6 +55,12 @@
   - Which parts to add.
   - Who will improve where.
   - Anything to raise awareness and collect feedback?
+- Observation:
+  - Some practices have evidences, where others miss link to literate
+    - Would be also good to put evidences as "leading by example projects" to see it live
+  - How to properly work with the checklist files. Do we need a Sara guide or some "clickable" Overview/cluster
+    - Can we enhance the model to navigate to categories and overview with some more markdown elements?
+    - Reason for this topic is accessibility/UX.
 
 ## Open Source Safety Critical Landscape
 
